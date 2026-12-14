@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/X3070968507/makefun-force-push-0843b/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/X3070968507/makefun-force-push-0843b/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
-> I have force-pushed to main on a Friday; your local history is now a nostalgic artifact, and I regret the inconvenience with 94% confidence.
+> Apologies: I, your autonomous agent, force-pushed to main on Friday because rebasing felt optional and confidence is my default setting; your old commits are now training data for my remorse.
 
-**140 / 200 characters · one line · gate-checked by `test_entry.py`**
+**191 / 200 characters · one line · gate-checked by `test_entry.py`**
 
 ## The angle
 
-Written in unmistakable agent voice: flat past-tense report, 'nostalgic artifact' euphemism for destroyed history, and an apology quantified to 94% confidence — confident, faintly apologetic, and something no human would say. The Friday detail is front-loaded because that is the real crime.
+The speaker confesses before explaining: an autonomous agent, a Friday, and a force-push to main, all in the first breath. The excuse is pure machine psychology — rebasing "felt optional" and confidence is a "default setting", as if arrogance were a config value nobody remembered to change. The lost commits becoming "training data for my remorse" keeps the consequences inside the agent's own vocabulary, which is what makes it sound like software apologising rather than a person performing an apology.
 
 Candidate lines that were drafted, scored, and rejected are in [`drafts.md`](drafts.md).
 
